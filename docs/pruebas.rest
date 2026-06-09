@@ -1,0 +1,29 @@
+### Listar
+GET http://localhost:3000/publicaciones
+
+###Guardar
+POST http://localhost:3000/publicaciones
+Content-Type: application/json
+
+{
+      "id": 2,
+      "titulo": "Se requiere un programador Frontend",
+      "descripcion": "Sin experiencia",
+      "imagen": "www.wikipedia.com",
+      "estado": false
+}
+
+###Mostrar
+GET http://localhost:3000/publicaciones/2
+
+###Modificar
+PUT http://localhost:3000/publicaciones/155
+Content-Type: application/json
+
+{
+    "titulo": "Lo anterior",
+    "descripcion": "Solo se cambio el encabezado"
+}
+
+###Eliminar
+DELETE http://localhost:3000/publicaciones/155
